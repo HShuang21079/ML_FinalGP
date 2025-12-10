@@ -141,7 +141,7 @@ movie_sentiment_project/
 │
 ├── sentiment_analysis.ipynb
 ├── sentiment_model.h5
-├── accuracy_plot.png       (optional but recommended)
+├── accuracy_plot.png
 ├── requirements.txt
 └── README.md
 ```
