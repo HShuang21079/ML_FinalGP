@@ -65,17 +65,9 @@ This is a strong result for a lightweight model without pre-trained embeddings.
 
 ### Training & Validation Accuracy Curve
 
-(Insert the image you generated here)
 
-Example:
+![Accuracy Curve](movie_sentiment_project/accuracy_plot.png)
 
-```
-![Accuracy Curve](accuracy_plot.png)
-```
-
-You can save your accuracy plot as `accuracy_plot.png` and upload it to GitHub so it renders correctly.
-
----
 
 ## How to Run This Project
 
