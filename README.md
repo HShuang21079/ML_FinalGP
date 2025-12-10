@@ -130,6 +130,7 @@ predict_sentiment("This movie was absolutely fantastic!")
 | **Shuai He**  | sh8349  |
 | **Max Zhang** | yz12020 |
 | **Shiyue Zhu** | sz4911 |
+| **Ningning Han** | nh2942 |
 
 ---
 
